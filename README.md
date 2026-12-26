@@ -89,7 +89,7 @@ The tools I'm using to build right now:
 ## Activity
 
 <a href="https://github.com/fg-cell">
-  <img src="assets/github-activity.png" width="100%" alt="Public GitHub activity snapshot, 25 December 2026: 15 public repositories, 45 contributions in the last 12 months, 12 active days, and a longest streak of 3 days.">
+  <img src="assets/github-activity.png" width="100%" alt="Public GitHub activity snapshot, 25 December 2026: 15 public repositories, 44 contributions in the last 12 months, 12 active days, and a longest streak of 3 days.">
 </a>
 
 I'm at the start of my public journey, and I'd rather show real numbers than inflated ones. The plan is simple: keep building, keep sharing, and let this snapshot tell a stronger story a year from now.
