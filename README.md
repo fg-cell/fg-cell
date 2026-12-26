@@ -12,6 +12,10 @@ I'm a computer science student at the **Federal University of Technology, Babura
 
 Right now I'm focused on **mobile development with TypeScript, React Native, and Expo**. I'm early in my public GitHub journey, so this profile is a living record of the process: real prototypes, work in progress, and lessons gathered along the way.
 
+<p align="center">
+  <img src="assets/profile-overview-diagram.png" width="100%" alt="Profile overview diagram: fg-cell hub connecting Narriva (Expo, React Native, TypeScript), StudyMate (Expo, React Native, Convex), VoteChain (Solidity, Hardhat), and Toolbox stack.">
+</p>
+
 ---
 
 ## What I'm building
@@ -30,6 +34,10 @@ Narriva is a mobile reading app built with Expo, React Native, and TypeScript. I
 - **Go beyond the page** — Story Universe brings characters, places, and moods together. Insights tracks your listening, and wallpapers turn scenes into art.
 - **Bring your own classics** — Search Project Gutenberg's public-domain catalogue and read classics inside the same reader.
 
+<p align="center">
+  <img src="assets/narriva-diagram.png" width="100%" alt="Narriva architecture diagram: App Shell, ReaderScreen, DiscoverScreen, Local State, LibraryScreen, ProfileScreen, OnlineScreen, UniverseScreen, InsightsScreen, PlusScreen connected by local state and service flows.">
+</p>
+
 Narriva is still in development. The [mobile README](https://github.com/fg-cell/Narriva-/blob/main/mobile/README.md) is refreshingly candid about what is built, what is demo-only, and what comes next.
 
 [Explore the repository →](https://github.com/fg-cell/Narriva-)
@@ -47,6 +55,10 @@ StudyMate is a mobile study app built with Expo, React Native, TypeScript, and a
 - **Capture and organise** — Scan documents to PDF, upload course files, and keep notes and projects together in a library.
 - **Plan the work** — Track assignments and exams with local reminders, completion tracking, and focused project and note templates.
 - **Study your material** — Use the Plus toolset to generate summaries, flashcards, and quizzes from your notes.
+
+<p align="center">
+  <img src="assets/studymate-diagram.png" width="100%" alt="StudyMate architecture diagram: App Shell, Library, Planner, Convex Backend, Projects & Notes, Tools (Plus), Profile & Settings, Firebase Auth, Superwall, Scan & Viewer connected by auth, storage, and AI service flows.">
+</p>
 
 StudyMate is also still in development. The architecture, tests, and setup docs are written; a first physical-device run and reliable cloud restore are the next things to tackle. You can follow the progress in the [project docs](https://github.com/fg-cell/Studymate-/blob/feat/convex-backend/docs/ARCHITECTURE.md).
 
@@ -103,3 +115,4 @@ If something here resonates with you — or you're also learning in public — c
 [![GitHub: fg-cell](https://img.shields.io/badge/GitHub-fg--cell-16263B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fg-cell)
 
 <sub>Profile artwork and activity snapshot refreshed on 25 December 2026. Activity figures come from GitHub's public contribution data for the last 12 months.</sub>
+<sub>Project diagrams show the verified app architecture from each repository's source structure.</sub>
