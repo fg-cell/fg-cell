@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-    <img src="assets/banner-light.png" width="100%" alt="Abdusamad Suleiman, computer science student and mobile app builder, currently building Narriva and StudyMate.">
+    <img src="assets/banner-light.png" width="100%" alt="Abdussamad Suleiman (Bin Suleiman), computer science student and mobile app builder, currently building Narriva and StudyMate.">
   </picture>
 </p>
 
-## Hey, I'm Abdusamad 👋
+## Hey, I'm Abdussamad (Bin Suleiman) 👋
 
 I'm a computer science student at the **Federal University of Technology, Babura (FUTB)** who learns by building. My favourite part of a project is turning an idea into something real, then being honest about what works, what doesn't, and what comes next.
 
