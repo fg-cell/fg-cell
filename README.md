@@ -66,6 +66,29 @@ StudyMate is also still in development. The architecture, tests, and setup docs 
 
 ---
 
+## Live websites
+
+Deployed and open to the public — tap any link to explore.
+
+### Products & experiments
+
+| Website | What it is | Live |
+|:--|:--|:-:|
+| **[Vantage Motors](https://3d3-three.vercel.app/)** | Luxury, performance and electric cars — explore the collection in real-time 3D. | [![Visit Vantage Motors](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://3d3-three.vercel.app/) |
+| **[Stockwise](https://stockwise-development.vercel.app/)** | Know your stock, record sales and understand your business performance. | [![Visit Stockwise](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://stockwise-development.vercel.app/) |
+| **[TaskFlow](https://astaskflowtech.appmedo.com/)** | A personal task ledger for students and educators — priorities, deadlines, overdue tracking and a completion dashboard. | [![Visit TaskFlow](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://astaskflowtech.appmedo.com/) |
+| **[NEXORA Lite](https://nexora-astech.vercel.app/)** | An editorial publishing workspace with a searchable library and a calm, quiet interface. | [![Visit NEXORA Lite](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://nexora-astech.vercel.app/) |
+| **[Forgex Engineering](https://engastech.netlify.app/)** | Engineering Precision. Building Possibilities. | [![Visit Forgex Engineering](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=netlify&logoColor=white)](https://engastech.netlify.app/) |
+
+### Portfolio
+
+| Website | What it is | Live |
+|:--|:--|:-:|
+| **[Abdussamad Suleiman — personal site](https://abdussamadsuleiman.netlify.app/)** | Exploring technology, building ideas, engineering possibilities. | [![Visit personal site](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=netlify&logoColor=white)](https://abdussamadsuleiman.netlify.app/) |
+| **[AS TECH — developer portfolio](https://abdulsamad-suleiman.vercel.app/)** | Software developer portfolio: real builds, honest status, hackathons and the stack behind them. | [![Visit AS TECH portfolio](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://abdulsamad-suleiman.vercel.app/) |
+
+---
+
 ## A side experiment
 
 ### VoteChain
