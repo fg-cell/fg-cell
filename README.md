@@ -66,26 +66,35 @@ StudyMate is also still in development. The architecture, tests, and setup docs 
 
 ---
 
-## Live websites
+## Websites
 
-Deployed and open to the public — tap any link to explore.
+Everything I've put on the web, each with a live preview. Tap any preview, name or badge to open it.
 
 ### Products & experiments
 
-| Website | What it is | Live |
-|:--|:--|:-:|
-| **[Vantage Motors](https://3d3-three.vercel.app/)** | Luxury, performance and electric cars — explore the collection in real-time 3D. | [![Visit Vantage Motors](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://3d3-three.vercel.app/) |
-| **[Stockwise](https://stockwise-development.vercel.app/)** | Know your stock, record sales and understand your business performance. | [![Visit Stockwise](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://stockwise-development.vercel.app/) |
-| **[TaskFlow](https://astaskflowtech.appmedo.com/)** | A personal task ledger for students and educators — priorities, deadlines, overdue tracking and a completion dashboard. | [![Visit TaskFlow](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://astaskflowtech.appmedo.com/) |
-| **[NEXORA Lite](https://nexora-astech.vercel.app/)** | An editorial publishing workspace with a searchable library and a calm, quiet interface. | [![Visit NEXORA Lite](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://nexora-astech.vercel.app/) |
-| **[ORBIA by AS TECH](https://asdigistore.vercel.app/)** | Online store for electronics, fashion, beauty, digital downloads and wholesale — transparent Naira pricing, secure checkout on partner platforms. | [![Visit ORBIA by AS TECH](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://asdigistore.vercel.app/) |
+| Preview | Website | What it is | Live |
+|:-:|:--|:--|:-:|
+| <a href="https://3d3-three.vercel.app/"><img src="assets/sites/vantage-motors.jpg" width="220" alt="Preview of the Vantage Motors website"></a> | **[Vantage Motors](https://3d3-three.vercel.app/)** | Luxury, performance and electric cars — explore the collection in real-time 3D. | [![Visit Vantage Motors](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://3d3-three.vercel.app/) |
+| <a href="https://stockwise-development.vercel.app/"><img src="assets/sites/stockwise.jpg" width="220" alt="Preview of the Stockwise sign-in page"></a> | **[Stockwise](https://stockwise-development.vercel.app/)** | Know your stock, record sales and understand your business performance. | [![Visit Stockwise](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://stockwise-development.vercel.app/) |
+| <a href="https://astaskflowtech.appmedo.com/"><img src="assets/sites/taskflow.jpg" width="220" alt="Preview of the TaskFlow sign-in page"></a> | **[TaskFlow](https://astaskflowtech.appmedo.com/)** | A personal task ledger for students and educators — priorities, deadlines, overdue tracking and a completion dashboard. | [![Visit TaskFlow](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://astaskflowtech.appmedo.com/) |
+| <a href="https://nexora-astech.vercel.app/"><img src="assets/sites/nexora-lite.jpg" width="220" alt="Preview of the NEXORA Lite home page"></a> | **[NEXORA Lite](https://nexora-astech.vercel.app/)** | An editorial publishing workspace with a searchable library and a calm, quiet interface. | [![Visit NEXORA Lite](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://nexora-astech.vercel.app/) |
+| <a href="https://asdigistore.vercel.app/"><img src="assets/sites/orbia-store.jpg" width="220" alt="Preview of the ORBIA store home page"></a> | **[ORBIA by AS TECH](https://asdigistore.vercel.app/)** | Online store for electronics, fashion, beauty, digital downloads and wholesale — transparent Naira pricing, secure checkout on partner platforms. | [![Visit ORBIA by AS TECH](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://asdigistore.vercel.app/) |
 
 ### Portfolio
 
-| Website | What it is | Live |
-|:--|:--|:-:|
-| **[Abdussamad Suleiman — personal site](https://abdussamadsuleiman.netlify.app/)** | Exploring technology, building ideas, engineering possibilities. | [![Visit personal site](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=netlify&logoColor=white)](https://abdussamadsuleiman.netlify.app/) |
-| **[AS TECH — developer portfolio](https://abdulsamad-suleiman.vercel.app/)** | Software developer portfolio: real builds, honest status, hackathons and the stack behind them. | [![Visit AS TECH portfolio](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://abdulsamad-suleiman.vercel.app/) |
+| Preview | Website | What it is | Live |
+|:-:|:--|:--|:-:|
+| <a href="https://abdussamadsuleiman.netlify.app/"><img src="assets/sites/personal-site.jpg" width="220" alt="Preview of the Abdussamad Suleiman personal website"></a> | **[Abdussamad Suleiman — personal site](https://abdussamadsuleiman.netlify.app/)** | Exploring technology, building ideas, engineering possibilities. | [![Visit personal site](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=netlify&logoColor=white)](https://abdussamadsuleiman.netlify.app/) |
+| *Preview coming soon* | **[AS TECH — developer portfolio](https://abdulsamad-suleiman.vercel.app/)** | Software developer portfolio: real builds, honest status, hackathons and the stack behind them. | [![Visit AS TECH portfolio](https://img.shields.io/badge/Visit-16263B?style=for-the-badge&logo=vercel&logoColor=white)](https://abdulsamad-suleiman.vercel.app/) |
+
+### Coming soon
+
+Two new apps are on the way — previews below are from each project's cover artwork, and the links go to their repositories.
+
+| Preview | App | What it is | Status |
+|:-:|:--|:--|:-:|
+| <a href="https://github.com/fg-cell/Narriva-"><img src="assets/narriva-cover.png" width="220" alt="Narriva cover artwork"></a> | **[Narriva](https://github.com/fg-cell/Narriva-)** | A calmer place to read and listen — paginated pages, read-aloud narration, and a story universe that shifts with the scene. | [![Coming soon](https://img.shields.io/badge/Coming%20soon-16263B?style=for-the-badge&logo=expo&logoColor=white)](https://github.com/fg-cell/Narriva-) |
+| <a href="https://github.com/fg-cell/Studymate-"><img src="assets/studymate-cover.png" width="220" alt="StudyMate cover artwork"></a> | **[StudyMate](https://github.com/fg-cell/Studymate-)** | Your pocket study assistant — capture, plan and study your coursework in one place. | [![Coming soon](https://img.shields.io/badge/Coming%20soon-16263B?style=for-the-badge&logo=expo&logoColor=white)](https://github.com/fg-cell/Studymate-) |
 
 ---
 
